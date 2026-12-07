@@ -11,11 +11,14 @@
 **Login**
 <img width="1287" height="1077" alt="image" src="https://github.com/user-attachments/assets/e3ccebb3-3f56-494e-88b0-51b0b452d5f6" />
 
-**Komik**
-<img width="1291" height="1077" alt="image" src="https://github.com/user-attachments/assets/bcfe39b2-ba03-4f4b-8ff1-b0bd6d12c931" />
-<img width="1292" height="1078" alt="image" src="https://github.com/user-attachments/assets/dcd91bd4-bfe3-4658-8f67-70b8e80eb195" />
+**Komik/post**
+<img width="1290" height="1078" alt="image" src="https://github.com/user-attachments/assets/d2d60003-f623-475b-bc28-f7203854f3cf" />
 
-****
+**get**
+**melihat semua**
+<img width="1292" height="1078" alt="image" src="https://github.com/user-attachments/assets/35113569-ec72-4ecf-8c53-2b1bc9ef5df4" />
+**melihat id**
+<img width="1288" height="1077" alt="image" src="https://github.com/user-attachments/assets/2d0cc6e1-d8fe-4de6-a160-e6a1154aeeb5" />
 
 ****
 
